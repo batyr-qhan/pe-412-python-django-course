@@ -1,0 +1,40 @@
+import math
+def calculation(a, b):
+    summation = a + b
+    subtraction = a - b
+    return summation, subtraction
+
+a, b = map(int, input("Введите два числа в одну строку: ").split())
+add, sub = calculation(a, b)
+print(f"Сумма чисел равна {add}, разница чисел равна {sub}.")
+
+# =================================
+
+def distance(x1, y1, x2, y2):
+    return math.sqrt((x2 - x1) ** 2 + (y2 - y1) ** 2)
+
+
+
+x1 = float(input())
+y1 = float(input())
+x2 = float(input())
+y2 = float(input())
+
+print(distance(x1, y1, x2, y2))
+# ================================================
+def power(a, n):
+    result = 1
+    if n > 0:
+        for _ in range(n):
+            result *= a
+    elif n < 0:
+        for _ in range(-n):
+            result *= a
+        result = 1 / result
+    return result
+
+
+a = float(input())
+n = int(input())
+
+print(power(a, n))
